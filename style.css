@@ -1,0 +1,93 @@
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f8ff; /* fundo branco suave */
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background-color: #9cb4ddf3;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #f8f8f8;
+}
+
+/* Menu de navegação */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  background-color: #df0584;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 5px #ad0d6a;
+  display: inline-block;
+}
+
+nav a:hover {
+  background-color: #df0584;
+  box-shadow: 0 0 10px #df0584, 0 0 20px #df0584;
+  transform: scale(1.05);
+}
+
+/* Seções principais */
+main {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Títulos das seções */
+section h2 {
+  color: #df0584;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+/* Blocos de conteúdo */
+section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Parágrafos */
+section p {
+  font-size: 1em;
+  line-height: 1.6;
+} 
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+/*Meu texto centralizado*/
+.conteudo {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 30px;
+}
